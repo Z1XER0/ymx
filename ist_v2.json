@@ -1,0 +1,57 @@
+{
+    "$schema": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/list_v2.schema.json",
+    "sources": [
+        {
+            "supportedVersions": ">=2.0.0",
+            "tracks": {
+                "40597465": {
+                    "coverUri": "raw.githubusercontent.com/Z1XER0/ymx/refs/heads/main/covers/40597465.png"
+                },
+                "105294065": {
+                    "coverUri": "raw.githubusercontent.com/Z1XER0/ymx/refs/heads/main/covers/105294065.png"
+                },
+                "131538272": {
+                    "coverUri": "raw.githubusercontent.com/Z1XER0/ymx/refs/heads/main/covers/131538272.png"
+                },
+                "142163109": {
+                    "title": "БПАН"
+                }
+            },
+            "tracksStorages": [
+                {
+                    "trackIds": [
+                        {
+                            "id": 40597465,
+                            "durationMs": 135837
+                        },
+                        {
+                            "id": 66409581,
+                            "durationMs": 148663
+                        },
+                        {
+                            "id": 105294065,
+                            "durationMs": 193254
+                        },
+                        {
+                            "id": 109996933,
+                            "durationMs": 74109
+                        },
+                        {
+                            "id": 131538272,
+                            "durationMs": 153601
+                        },
+                        {
+                            "id": 142163109,
+                            "durationMs": 131564
+                        },
+                        {
+                            "id": 147993020,
+                            "durationMs": 126396
+                        }
+                    ],
+                    "urlTemplate": "raw.githubusercontent.com/Z1XER0/ymx/refs/heads/main/tracks/%%"
+                }
+            ]
+        }
+    ]
+}
