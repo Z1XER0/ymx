@@ -10,6 +10,9 @@
                 "105294065": {
                     "coverUri": "raw.githubusercontent.com/Z1XER0/ymx/refs/heads/main/covers/105294065.png"
                 },
+                "109996944": {
+                    "title": "Набухаюсь накурюсь"
+                },
                 "131538272": {
                     "coverUri": "raw.githubusercontent.com/Z1XER0/ymx/refs/heads/main/covers/131538272.png"
                 },
@@ -55,6 +58,7 @@
                     ],
                     "urlTemplate": "raw.githubusercontent.com/Z1XER0/ymx/refs/heads/main/tracks/%%"
                 }
+            ]
             ],
             "artistsInsertions": {
                 "3095130": {
